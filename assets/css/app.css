@@ -867,11 +867,11 @@ body {
   }
 }
 .index__gift {
-  width: calc(520 / var(--d-size) * var(--vw));
+  width: calc(480 / var(--d-size) * var(--vw));
   position: absolute;
   left: 50%;
   top: 50%;
-  translate: -53% -48%;
+  translate: -50% -58%;
 }
 @media (min-width: 768px) and (max-width: 992px) {
   .index__gift {
@@ -931,16 +931,17 @@ body {
   }
 }
 .index__app-download {
-  display: flex;
   position: absolute;
   left: 50%;
   top: 50%;
   translate: -50% 309%;
   gap: calc(20 / var(--d-size) * var(--vw));
   justify-content: center;
+  display: none;
 }
 @media (min-width: 768px) and (max-width: 992px) {
   .index__app-download {
+    display: flex;
     flex-direction: column;
     translate: 86% -50%;
     gap: calc(4 / var(--d-size) * var(--vw));
@@ -948,6 +949,7 @@ body {
 }
 @media (min-width: 993px) and (max-width: 1200px) {
   .index__app-download {
+    display: flex;
     flex-direction: column;
     translate: 86% -50%;
     gap: calc(4 / var(--d-size) * var(--vw));
@@ -955,6 +957,7 @@ body {
 }
 @media (min-width: 1201px) and (max-width: 3840px) {
   .index__app-download {
+    display: flex;
     flex-direction: column;
     translate: 86% -50%;
     gap: calc(4 / var(--d-size) * var(--vw));
@@ -966,6 +969,7 @@ body {
   background: transparent url("../png/index-app-bg.png") no-repeat 0 0;
   background-size: 100% auto;
   position: relative;
+  font-size: 0;
 }
 @media (min-width: 768px) and (max-width: 992px) {
   .index__btn-app {
@@ -2029,12 +2033,12 @@ body {
   }
 }
 .reservation-event-3__cht {
-  width: calc(260 / var(--d-size) * var(--vw));
-  aspect-ratio: 369/271;
+  width: calc(348 / var(--d-size) * var(--vw));
+  aspect-ratio: 558/327;
   position: absolute;
   left: 50%;
   top: 50%;
-  translate: -28% -117%;
+  translate: -35% -120%;
   z-index: 0;
 }
 @media (min-width: 768px) and (max-width: 992px) {
@@ -2180,31 +2184,37 @@ body {
   z-index: 0;
 }
 .reservation-event-4__main-title {
-  width: calc(350 / var(--d-size) * var(--vw));
+  width: calc(270 / var(--d-size) * var(--vw));
   margin-inline: auto;
-  position: relative;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% 60%;
+  z-index: 20;
 }
 @media (min-width: 768px) and (max-width: 992px) {
   .reservation-event-4__main-title {
-    width: calc(448 / var(--d-size) * var(--vw));
-    z-index: 10;
+    width: calc(180 / var(--d-size) * var(--vw));
+    translate: 66% -299%;
   }
 }
 @media (min-width: 993px) and (max-width: 1200px) {
   .reservation-event-4__main-title {
-    width: calc(448 / var(--d-size) * var(--vw));
-    z-index: 10;
+    width: calc(180 / var(--d-size) * var(--vw));
+    translate: 66% -299%;
   }
 }
 @media (min-width: 1201px) and (max-width: 3840px) {
   .reservation-event-4__main-title {
-    width: calc(448 / var(--d-size) * var(--vw));
-    z-index: 10;
+    width: calc(180 / var(--d-size) * var(--vw));
+    translate: 66% -299%;
   }
 }
 .reservation-event-4__prize {
   display: flex;
   flex-direction: column;
+  position: relative;
+  z-index: 0;
 }
 @media (min-width: 768px) and (max-width: 992px) {
   .reservation-event-4__prize {
@@ -2212,7 +2222,7 @@ body {
     width: calc(620 / var(--d-size) * var(--vw));
     margin-inline: auto;
     position: relative;
-    aspect-ratio: 2/1;
+    aspect-ratio: 2/1.6;
     z-index: 5;
   }
 }
@@ -2222,7 +2232,7 @@ body {
     width: calc(620 / var(--d-size) * var(--vw));
     margin-inline: auto;
     position: relative;
-    aspect-ratio: 2/1;
+    aspect-ratio: 2/1.6;
     z-index: 5;
   }
 }
@@ -2232,7 +2242,7 @@ body {
     width: calc(620 / var(--d-size) * var(--vw));
     margin-inline: auto;
     position: relative;
-    aspect-ratio: 2/1;
+    aspect-ratio: 2/1.6;
     z-index: 5;
   }
 }
@@ -2371,6 +2381,71 @@ body {
 @media (min-width: 1201px) and (max-width: 3840px) {
   .reservation-event-4__prize-2, .reservation-event-4__prize-3, .reservation-event-4__prize-4 {
     width: calc(225 / var(--d-size) * var(--vw));
+  }
+}
+.reservation-event-4__video {
+  width: calc(136 / var(--d-size) * var(--vw));
+  aspect-ratio: 10/4.6;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 30;
+  transform: translate3d(-97%, 138%, 0);
+  border-radius: calc(6 / var(--d-size) * var(--vw));
+  overflow: hidden;
+}
+@media (min-width: 768px) and (max-width: 992px) {
+  .reservation-event-4__video {
+    width: calc(122 / var(--d-size) * var(--vw));
+    transform: translate3d(-148%, 242%, 0);
+  }
+}
+@media (min-width: 993px) and (max-width: 1200px) {
+  .reservation-event-4__video {
+    width: calc(122 / var(--d-size) * var(--vw));
+    transform: translate3d(-148%, 242%, 0);
+  }
+}
+@media (min-width: 1201px) and (max-width: 3840px) {
+  .reservation-event-4__video {
+    width: calc(122 / var(--d-size) * var(--vw));
+    transform: translate3d(-148%, 242%, 0);
+  }
+}
+.reservation-event-4__video video {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: contain;
+  transform: translate3d(0, -1%, 0);
+}
+.reservation-event-4__pet-hand {
+  width: calc(182 / var(--d-size) * var(--vw));
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate3d(-84%, 179%, 0);
+  z-index: 40;
+  filter: drop-shadow(0 0.1rem 0.1rem rgba(0, 0, 0, 0.4));
+  pointer-events: none;
+}
+@media (min-width: 768px) and (max-width: 992px) {
+  .reservation-event-4__pet-hand {
+    width: calc(160 / var(--d-size) * var(--vw));
+    transform: translate3d(-123%, 306%, 0);
+  }
+}
+@media (min-width: 993px) and (max-width: 1200px) {
+  .reservation-event-4__pet-hand {
+    width: calc(160 / var(--d-size) * var(--vw));
+    transform: translate3d(-123%, 306%, 0);
+  }
+}
+@media (min-width: 1201px) and (max-width: 3840px) {
+  .reservation-event-4__pet-hand {
+    width: calc(160 / var(--d-size) * var(--vw));
+    transform: translate3d(-123%, 306%, 0);
   }
 }
 
