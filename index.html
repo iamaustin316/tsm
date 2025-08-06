@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="description" content="description">
+  <meta name="keywords" content="keywords">
+  <meta property="og:title" content="《救世者之樹Ｍ》事前預約活動">
+  <meta property="og:description" content="description">
+  <meta property="og:url" content="https://tosm-treeofsavior.beanfun.com/event/register/">
+  <title>《救世者之樹Ｍ》事前預約活動</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@200..900&display=swap"
+    rel="stylesheet">
+  <script src="https://tw.beanfun.com/js/GA_CodeNew.js"></script>
+  <script type="text/javascript" src="https://frontend.beanfun.com/plugins/game-footer/game-footer.js" id="game-footer"
+    prod="救世者之樹M" theme="dark"></script>
+  <script type="module" crossorigin src="./js/app.js"></script>
+  <link rel="modulepreload" crossorigin href="./js/gsap.js">
+  <link rel="modulepreload" crossorigin href="./js/lenis.js">
+  <link rel="modulepreload" crossorigin href="./js/swiper.js">
+  <link rel="stylesheet" crossorigin href="./assets/css/swiper.css">
+  <link rel="stylesheet" crossorigin href="./assets/css/app.css">
+</head>
+
+<body>
+  <div class="loading">
+    <div class="loading__logo"></div>
+    <p class="loading__text">LOADING</p>
+  </div>
+  <div class="wrap">
+    <header class="site-header">
+      <div class="site-header__logo">
+        <a href="https://tosm-treeofsavior.beanfun.com/" title="救世者之樹M">救世者之樹M</a>
+      </div>
+      <div class="site-header__nav-wrap">
+        <nav class="site-header__nav">
+          <a class="site-header__btn-link btn-index" href="#index">首頁</a>
+          <a class="site-header__btn-link btn-reservation" href="#reservation">預約送時裝</a>
+          <a class="site-header__btn-link btn-role" href="#role">職業介紹</a>
+          <a class="site-header__btn-link btn-feature" href="#feature">遊戲特色</a>
+        </nav>
+        <div class="site-header__sns">
+          <a href="#" class="site-header__btn-sns facebook">FACEBOOK</a>
+          <a href="#" class="site-header__btn-sns instagram">INSTAGRAM</a>
+          <a href="#" class="site-header__btn-sns threads">THREADS</a>
+          <a href="#" class="site-header__btn-sns youtube">YOUTUBE</a>
+        </div>
+      </div>
+      <div class="site-header__toggle"></div>
+    </header>
+    <main class="site-main">
+      <section class="section-block index" id="index">
+        <div class="index__main-title">
+          <img src="./assets/png/index-main-title@2x.png" alt="超人氣RPG火熱預約中!">
+        </div>
+        <div class="index__content">
+          <div class="index__gift">
+            <img src="./assets/png/index-gift-d.png" alt="完成預約任選一套時裝加碼抽巴黎來回機票">
+          </div>
+          <div class="index__qrcode">
+            <img src="./assets/png/index-qrcode@2x.png" alt="">
+          </div>
+          <div class="index__app-download">
+            <a class="index__btn-app google-play" href="https://play.google.com/store/apps/details?id=com.gamania.tosm"
+              target="_blank"></a>
+            <a class="index__btn-app app-store" href="https://apps.apple.com/us/app/救世者之樹m/id6458050011"
+              target="_blank"></a>
+          </div>
+          <div class="index__btn-reservation-wrap">
+            <div class="index__btn-reservation" id="index-btn-reservation" title="立即預約">立即預約</div>
+          </div>
+        </div>
+        <div class="index__video">
+          <video loop muted loop playsinline autoplay>
+            <source src="./video/index-video.mp4" type="video/mp4">
+          </video>
+        </div>
+      </section>
+      <section class="section-block reservation" id="reservation">
+        <!--reservation-event-1-start-->
+        <div class="reservation-event-1">
+          <div class="reservation-event-1__cht">
+            <picture>
+              <source srcset="./assets/png/reservation-event-1-cht-d.png" media="(min-width: 768px)" />
+              <img src="./assets/png/reservation-event-1-cht.png" alt="">
+            </picture>
+          </div>
+          <div class="reservation-event-1__content">
+            <div class="reservation-event-1__form" id="reservation-form">
+              <div class="reservation-event-1__main-title">
+                <picture>
+                  <source srcset="./assets/png/reservation-event-1-slogan-d.png"
+                    media="(min-width: 768px)" />
+                  <img src="./assets/png/reservation-event-1-slogan.png" alt="立即預約送最佳助攻夥伴隨行者x10">
+                </picture>
+              </div>
+              <div class="reservation-event-1__form-data">
+                <div class="reservation-event-1__field">
+                  <div class="reservation-event-1__mcc">
+                    <span class="reservation-event-1__value" id="mcc-value">台灣+886</span>
+                    <div class="reservation-event-1__dropdown">
+                      <div class="reservation-event-1__dropdown-item" data-number="886" data-country="台灣">
+                        <span>台灣</span><span>+886</span>
+                      </div>
+                      <div class="reservation-event-1__dropdown-item" data-number="852" data-country="香港">
+                        <span>香港</span><span>+852</span>
+                      </div>
+                      <div class="reservation-event-1__dropdown-item" data-number="853" data-country="澳門">
+                        <span>澳門</span><span>+853</span>
+                      </div>
+                    </div>
+                  </div>
+                  <input class="reservation-event-1__input" placeholder="請輸入手機號碼" maxlength="10" id="mobile-input">
+                </div>
+                <div class="reservation-event-1__row">
+                  <input class="reservation-event-1__input-otp" id="otp-input" placeholder="輸入簡訊驗證碼" maxlength="6">
+                  <button class="reservation-event-1__btn-send" id="reservation-btn-send">取得驗證碼</button>
+                </div>
+                <label class="reservation-event-1__checkbox">
+                  同意<span class="reservation-event-1__btn-privacy" id="reservation-btn-privacy">相關隱私權政策使用及接收獎勵消息</span>
+                  <input type="checkbox" id="privacy">
+                  <span class="reservation-event-1__checkmark"></span>
+                </label>
+                <button class="reservation-event-1__btn-submit" id="reservation-button-submit">立即預約</button>
+              </div>
+            </div>
+            <div class="reservation-event-1__complete" id="reservation-complete">
+              <picture>
+                <source srcset="./assets/png/reservation-event-complete-d.png" media="(min-width: 768px)" />
+                <img src="./assets/png/reservation-event-complete.png" alt="手機預約已完成">
+              </picture>
+            </div>
+          </div>
+        </div>
+        <!--reservation-event-1-end-->
+        <!--reservation-event-2-start-->
+        <div class="reservation-event-2">
+          <div class="reservation-event-2__cht">
+            <picture>
+              <source srcset="./assets/png/reservation-event-2-cht-d.png" media="(min-width: 768px)" />
+              <img src="./assets/png/reservation-event-2-cht.png" alt="">
+            </picture>
+          </div>
+          <div class="reservation-event-2__content">
+            <div class="reservation-event-2__main-title">
+              <picture>
+                <source srcset="./assets/png/reservation-event-2-slogan-d.png" media="(min-width: 768px)" />
+                <img src="./assets/png/reservation-event-2-slogan.png" alt="前往雙平台預約50件時裝任選一件">
+              </picture>
+            </div>
+            <div class="reservation-event-2__app-download">
+              <a class="reservation-event-2__btn-app google-play"
+                href="https://play.google.com/store/apps/details?id=com.gamania.tosm" target="_blank"></a>
+              <a class="reservation-event-2__btn-app app-store" href="https://apps.apple.com/us/app/救世者之樹m/id6458050011"
+                target="_blank"></a>
+            </div>
+          </div>
+        </div>
+        <!--reservation-event-2-end-->
+        <!--reservation-event-3-start-->
+        <div class="reservation-event-3">
+          <div class="reservation-event-3__cht">
+            <picture>
+              <source srcset="./assets/png/reservation-event-3-cht-d.png" media="(min-width: 768px)" />
+              <img src="./assets/png/reservation-event-3-cht.png" alt="">
+            </picture>
+          </div>
+          <div class="reservation-event-3__content">
+            <div class="reservation-event-3__main-title">
+              <picture>
+                <source srcset="./assets/png/reservation-event-3-slogan-d.png" media="(min-width: 768px)" />
+                <img src="./assets/png/reservation-event-3-slogan.png" alt="透過卡巴拉生命之樹探索自我尋找命定之人!">
+              </picture>
+            </div>
+            <a class="reservation-event-3__btn-facebook" href="#">前往官方粉絲團</a>
+          </div>
+        </div>
+        <!--reservation-event-3-end-->
+        <!--reservation-event-4-start-->
+        <div class="reservation-event-4">
+          <div class="reservation-event-4__content">
+            <div class="reservation-event-4__main-title">
+              <picture>
+                <source srcset="./assets/png/reservation-event-4-slogan-d.png" media="(min-width: 768px)" />
+                <img src="./assets/png/reservation-event-4-slogan.png" alt="完成三個活動加碼抽超浪漫好禮!">
+              </picture>
+            </div>
+            <div class="reservation-event-4__prize">
+              <div class="reservation-event-4__prize-1">
+                <picture>
+                  <source srcset="./assets/png/reservation-event-4-prize-1-d.png"
+                    media="(min-width: 768px)" />
+                  <img src="./assets/png/reservation-event-4-prize-1.png" alt="">
+                </picture>
+                <div class="reservation-event-4__prize-light">
+                  <img src="./assets/png/reservation-event-4-prize-1-light.png" alt="">
+                </div>
+              </div>
+              <div class="reservation-event-4__prize-wrap">
+                <div class="reservation-event-4__prize-2">
+                  <picture>
+                    <source srcset="./assets/png/reservation-event-4-prize-2-d.png"
+                      media="(min-width: 768px)" />
+                    <img src="./assets/png/reservation-event-4-prize-2.png" alt="">
+                  </picture>
+                </div>
+                <div class="reservation-event-4__prize-3">
+                  <picture>
+                    <source srcset="./assets/png/reservation-event-4-prize-3-d.png"
+                      media="(min-width: 768px)" />
+                    <img src="./assets/png/reservation-event-4-prize-3.png" alt="">
+                  </picture>
+                </div>
+                <div class="reservation-event-4__prize-4">
+                  <picture>
+                    <source srcset="./assets/png/reservation-event-4-prize-4-d.png"
+                      media="(min-width: 768px)" />
+                    <img src="./assets/png/reservation-event-4-prize-4.png" alt="">
+                  </picture>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--reservation-event-4-end-->
+      </section>
+      <section class="section-block role" id="role">
+        <div class="role__main-title">
+          <img src="./assets/png/role-main-title.png" alt="職業介紹">
+        </div>
+        <div class="role__content">
+          <div class="role__slider-wrap">
+            <div class="swiper role-swiper">
+              <div class="swiper-wrapper">
+                <!--劍士-->
+                <div class="swiper-slide role-item">
+                  <div class="role-item__wrap">
+                    <div class="role-item__title">
+                      <picture>
+                        <source srcset="./assets/png/swordsman-title-d.png" media="(min-width: 768px)" />
+                        <img src="./assets/png/swordsman-title.png" alt="劍士">
+                      </picture>
+                    </div>
+                    <div class="role-item__name">
+                      <img src="./assets/png/swordsman-sub-title-d.png" alt="">
+                    </div>
+                    <p class="role-item__text">擁有優異的力量與防禦的角色，<br>
+                      擅長運用多樣劍術應對各種狀況，<br>
+                      善於戰鬥中保持穩定輸出的職業。</p>
+                    <div class="role-item__role">
+                      <div class="role-item__role-title">
+                        <picture>
+                          <source srcset="./assets/png/role-choose-title-d.png" media="(min-width: 768px)" />
+                          <img src="./assets/png/role-choose-title.png" alt="職業選擇">
+                        </picture>
+                      </div>
+                      <div class="role-item__icons">
+                        <img src="./assets/png/swordsman-icon@2x.png" alt="劍士">
+                      </div>
+                    </div>
+                    <div class="role-item__cht-wrap">
+                      <div class="role-item__swordsman-cht-man">
+                        <img class="role-item-man" src="./assets/png/swordsman-man.png" alt="">
+                      </div>
+                      <div class="role-item__swordsman-cht-woman">
+                        <img class="role-item-woman" src="./assets/png/swordsman-woman.png" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--劍士-->
+                <!--法師-->
+                <div class="swiper-slide role-item">
+                  <div class="role-item__wrap">
+                    <div class="role-item__title">
+                      <picture>
+                        <source srcset="./assets/png/wizard-title-d.png" media="(min-width: 768px)" />
+                        <img src="./assets/png/wizard-title.png" alt="法師">
+                      </picture>
+                    </div>
+                    <div class="role-item__name">
+                      <img src="./assets/png/wizard-sub-title-d.png" alt="">
+                    </div>
+                    <p class="role-item__text">法師精通操控各種元素，<br>
+                      能遠距離施放強大技能壓制敵人，<br>
+                      以靈活多樣的強大攻擊應對戰鬥。</p>
+                    <div class="role-item__role">
+                      <div class="role-item__role-title">
+                        <picture>
+                          <source srcset="./assets/png/role-choose-title-d.png" media="(min-width: 768px)" />
+                          <img src="./assets/png/role-choose-title.png" alt="職業選擇">
+                        </picture>
+                      </div>
+                      <div class="role-item__icons">
+                        <img src="./assets/png/wizard-icon@2x.png" alt="法師">
+                      </div>
+                    </div>
+                    <div class="role-item__cht-wrap">
+                      <div class="role-item__wizard-cht-man">
+                        <img class="role-item-man" src="./assets/png/wizard-man.png" alt="">
+                      </div>
+                      <div class="role-item__wizard-cht-woman">
+                        <img class="role-item-woman" src="./assets/png/wizard-woman.png" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--法師-->
+                <!--弓箭手-->
+                <div class="swiper-slide role-item">
+                  <div class="role-item__wrap">
+                    <div class="role-item__title">
+                      <picture>
+                        <source srcset="./assets/png/archer-title-d.png" media="(min-width: 768px)" />
+                        <img src="./assets/png/archer-title.png" alt="弓箭手">
+                      </picture>
+                    </div>
+                    <div class="role-item__name">
+                      <img src="./assets/png/archer-sub-title-d.png" alt="">
+                    </div>
+                    <p class="role-item__text">專精遠距離並擁有敏捷身手的弓箭手，<br>
+                      在敵人毫無防備時給予致命一擊，<br>
+                      連續射擊！釋放箭雨！讓敵人束手無策。</p>
+                    <div class="role-item__role">
+                      <div class="role-item__role-title">
+                        <picture>
+                          <source srcset="./assets/png/role-choose-title-d.png" media="(min-width: 768px)" />
+                          <img src="./assets/png/role-choose-title.png" alt="職業選擇">
+                        </picture>
+                      </div>
+                      <div class="role-item__icons">
+                        <img src="./assets/png/archer-icon@2x.png" alt="弓箭手">
+                      </div>
+                    </div>
+                    <div class="role-item__cht-wrap">
+                      <div class="role-item__archer-cht-man">
+                        <img class="role-item-man" src="./assets/png/archer-man.png" alt="">
+                      </div>
+                      <div class="role-item__archer-cht-woman">
+                        <img class="role-item-woman" src="./assets/png/archer-woman.png" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--弓箭手-->
+                <!--牧師-->
+                <div class="swiper-slide role-item">
+                  <div class="role-item__wrap">
+                    <div class="role-item__title">
+                      <picture>
+                        <source srcset="./assets/png/cleric-title-d.png" media="(min-width: 768px)" />
+                        <img src="./assets/png/cleric-title.png" alt="牧師">
+                      </picture>
+                    </div>
+                    <div class="role-item__name">
+                      <img src="./assets/png/cleric-sub-title-d.png" alt="">
+                    </div>
+                    <p class="role-item__text">能近距離攻擊對敵人造成有效傷害，<br>
+                      同時擁有恢復血量的能力，<br>
+                      是兼具攻擊與支援的最佳選擇。</p>
+                    <div class="role-item__role">
+                      <div class="role-item__role-title">
+                        <picture>
+                          <source srcset="./assets/png/role-choose-title-d.png" media="(min-width: 768px)" />
+                          <img src="./assets/png/role-choose-title.png" alt="職業選擇">
+                        </picture>
+                      </div>
+                      <div class="role-item__icons">
+                        <img src="./assets/png/cleric-icon@2x.png" alt="牧師">
+                      </div>
+                    </div>
+                    <div class="role-item__cht-wrap">
+                      <div class="role-item__cleric-cht-man">
+                        <img class="role-item-man" src="./assets/png/cleric-man.png" alt="">
+                      </div>
+                      <div class="role-item__cleric-cht-woman">
+                        <img class="role-item-woman" src="./assets/png/cleric-woman.png" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--牧師-->
+                <!--斥侯-->
+                <div class="swiper-slide role-item">
+                  <div class="role-item__wrap">
+                    <div class="role-item__title">
+                      <picture>
+                        <source srcset="./assets/png/scout-title-d.png" media="(min-width: 768px)" />
+                        <img src="./assets/png/scout-title.png" alt="斥侯">
+                      </picture>
+                    </div>
+                    <div class="role-item__name">
+                      <img src="./assets/png/scout-sub-title-d.png" alt="">
+                    </div>
+                    <p class="role-item__text">擁有敏捷身手和精湛的暗殺技巧，<br>
+                      結合速度與華麗的攻勢來擾亂敵人，<br>
+                      使戰鬥中能輕鬆解決對手。</p>
+                    <div class="role-item__role">
+                      <div class="role-item__role-title">
+                        <picture>
+                          <source srcset="./assets/png/role-choose-title-d.png" media="(min-width: 768px)" />
+                          <img src="./assets/png/role-choose-title.png" alt="職業選擇">
+                        </picture>
+                      </div>
+                      <div class="role-item__icons">
+                        <img src="./assets/png/scout-icon@2x.png" alt="斥侯">
+                      </div>
+                    </div>
+                    <div class="role-item__cht-wrap">
+                      <div class="role-item__scout-cht-man">
+                        <img class="role-item-man" src="./assets/png/scout-man.png" alt="">
+                      </div>
+                      <div class="role-item__scout-cht-woman">
+                        <img class="role-item-woman" src="./assets/png/scout-woman.png" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--斥侯-->
+              </div>
+            </div>
+            <div class="role__swiper-button-prev"></div>
+            <div class="role__swiper-button-next"></div>
+          </div>
+          <div class="role__nav">
+            <div class="role__btn-role swordsman" data-index="0">劍士</div>
+            <div class="role__btn-role wizard" data-index="1">法師</div>
+            <div class="role__btn-role archer" data-index="2">弓箭手</div>
+            <div class="role__btn-role cleric" data-index="3">牧師</div>
+            <div class="role__btn-role scout" data-index="4">斥侯</div>
+          </div>
+        </div>
+      </section>
+      <section class="section-block feature" id="feature">
+        <div class="feature__main-title">
+          <img src="./assets/png/feature-main-title.png" alt="遊戲特色">
+        </div>
+        <div class="feature__slider-wrap">
+          <div class="swiper feature-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="feature__image">
+                  <img src="./assets/jpg/feature-slide-1.jpg" alt="">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="feature__image">
+                  <img src="./assets/jpg/feature-slide-2.jpg" alt="">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="feature__image">
+                  <img src="./assets/jpg/feature-slide-3.jpg" alt="">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="feature__image">
+                  <img src="./assets/jpg/feature-slide-4.jpg" alt="">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="feature__image">
+                  <img src="./assets/jpg/feature-slide-5.jpg" alt="">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="feature__image">
+                  <img src="./assets/jpg/feature-slide-6.jpg" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="feature__swiper-button-prev"></div>
+          <div class="feature__swiper-button-next"></div>
+        </div>
+      </section>
+      <section class="section-block remind" id="remind">
+        <div class="remind__inner">
+          <div class="remind__main-title">
+            <img src="./assets/png/remind-main-title.png" alt="注意事項">
+          </div>
+          <div class="remind__content" data-lenis-prevent>
+            <ol>
+              <li>活動期間：即日起至《救世者之樹M》上市前一日23:59為止。</li>
+              <li>每個手機號碼僅限申請一次事前預約活動。</li>
+              <li>活動期間內，凡透過手機號碼預約、商店預約，獎勵將於遊戲正式上市後30天內，透過遊戲信件發送。</li>
+              <li>活動期間內，凡成功分享專屬連結，獎勵將於遊戲上市時以簡訊方式，發送序號至預約的手機號碼，遊戲上市後即可兌換，每個遊戲帳號只能使用同類型序號一次，不得重複兌換，若手機號碼提供錯誤，視同放棄得獎資格。
+              </li>
+              <li>完成手機預約，才能取得個人專屬連結參加活動三。</li>
+              <li>虛寶序號請務必妥善保管，不洩露給他人，若因此產生序號無法兌換等事項需自行承擔。</li>
+              <li>實體獎項將於遊戲正式開服後兩週內於官方粉絲團公告，並傳簡訊與得獎人核對收件資料。</li>
+              <li>實體獎項得獎者請於收到簡訊通知後，請配合官方領獎程序填寫資料，若手機號碼提供錯誤或無法配合者，視同放棄得獎資格。</li>
+              <li>舉辦期間及活動內容，將有可能不經預告進行調整。</li>
+              <li>
+                活動期間，如因遊戲異常產生與公告內容不符的道具(包含但不限於道具功能、道具名稱，道具數量、取得方式...等)，相關道具持有權仍屬於活動主辦方，活動主辦方得視情況逕行道具回收；或依照取得優先順序，進行道具回收。
+              </li>
+            </ol>
+          </div>
+          <div class="remind__app">
+            <div class="remind__sub-title">
+              <img src="./assets/png/remind-sub-title.png" alt="前往預約">
+            </div>
+            <div class="remind__app-download">
+              <a class="remind__btn-app google-play"
+                href="https://play.google.com/store/apps/details?id=com.gamania.tosm" target="_blank"></a>
+              <a class="remind__btn-app app-store" href="https://apps.apple.com/us/app/救世者之樹m/id6458050011"
+                target="_blank"></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <!--一般出錯-->
+  <div class="modal" id="modal-error">
+    <div class="modal__overlay">
+      <div class="modal__content">
+        <button class="modal__btn-close">關閉</button>
+        <!--20241106-修正-->
+        <div class="modal__message">
+          <div class="modal__icon error"></div>
+          <h2 class="modal__title">出錯了...</h2>
+          <p class="modal__text">現在遇到了錯誤，請重新嘗試。</p>
+        </div>
+        <!--20241106-修正-->
+      </div>
+    </div>
+  </div>
+  <!--一般出錯-->
+  <!--完成預約-->
+  <div class="modal" id="modal-complete">
+    <div class="modal__overlay">
+      <div class="modal__content complete">
+        <button class="modal__btn-close">關閉</button>
+        <!--20241106-修正-->
+        <div class="modal__message">
+          <div class="modal__icon check"></div>
+          <h2 class="modal__title">您已完成事前預約</h2>
+          <p class="modal__text">加入粉絲團或邀請好友，<br>獲得更多實體獎勵吧。</p>
+          <div class="modal__sns">
+            <a href="#" class="modal__btn-sns facebook">FACEBOOK</a>
+            <a href="#" class="modal__btn-sns instagram">INSTAGRAM</a>
+            <a href="#" class="modal__btn-sns threads">THREADS</a>
+            <a href="#" class="modal__btn-sns youtube">YOUTUBE</a>
+          </div>
+        </div>
+        <!--20241106-修正-->
+      </div>
+    </div>
+  </div>
+  <!--完成預約-->
+  <!--OTP錯誤-->
+  <div class="modal" id="modal-otp">
+    <div class="modal__overlay">
+      <div class="modal__content">
+        <button class="modal__btn-close">關閉</button>
+        <!--20241106-修正-->
+        <div class="modal__message">
+          <div class="modal__icon error"></div>
+          <h2 class="modal__title">驗證碼不正確</h2>
+          <p class="modal__text">請重新輸入</p>
+        </div>
+        <!--20241106-修正-->
+      </div>
+    </div>
+  </div>
+  <!--OTP錯誤-->
+  <!--手機格式錯誤-->
+  <div class="modal" id="modal-mobile">
+    <div class="modal__overlay">
+      <div class="modal__content">
+        <button class="modal__btn-close">關閉</button>
+        <!--20241106-修正-->
+        <div class="modal__message">
+          <div class="modal__icon error"></div>
+          <h2 class="modal__title">號碼錯誤</h2>
+          <p class="modal__text">此手機號碼輸入錯誤，請再次確認，<br>並修改您輸入的手機號碼。</p>
+        </div>
+        <!--20241106-修正-->
+      </div>
+    </div>
+  </div>
+  <!--手機格式錯誤-->
+  <!--自訂錯誤訊息-->
+  <div class="modal" id="modal-custom">
+    <div class="modal__overlay">
+      <div class="modal__content">
+        <button class="modal__btn-close">關閉</button>
+        <div class="modal__message" id="modal-custom-message"></div>
+      </div>
+    </div>
+  </div>
+  <!--自訂錯誤訊息-->
+</body>
+
+</html>
